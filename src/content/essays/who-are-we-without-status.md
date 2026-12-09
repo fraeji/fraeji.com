@@ -1,0 +1,21 @@
+---
+title: "Who are we without status?"
+date: "2026-12"
+description: "What happens when the fickle elements of your daily life are suddenly stripped away?"
+order: 8
+featured:
+  label: "Originally published on Substack."
+  url: https://fraeji.substack.com/p/who-are-we-without-status
+---
+
+I’m approaching my 30th year, in four months to be exact. I’ve been in the same place for nearly 11 years, where I’ve built my life: meeting friends, my partner, defining a career path, studying, finding my boundaries, my hobbies and making my cocoon. Life-altering situations have taken place; canonical decisions have been made here. I may have been born elsewhere, but this is the place that has made me. I know myself well. I know who I am. And then, four months before my 30th birthday, everything changes. The calm, maybe even safe or comfortable routine that I have been used to, that I’ve curated, must change. Thrust into a world of uncertainty, excitement, fear and exhilaration: I must reprioritise. I’m someone who clings to routine. I need it to stay sane, to feel like a functioning member of society, to feel productive. If I stray from it, I feel untethered, lost at sea. I blame my erratic moods and sense of unease on not having it. “The body loves routine,” shiny-headed podcasters evangelise. A cocktail of magnesium, vitamin C, D, ashwagandha and a flurry of others is prescribed. In this moment, my body has been free from its tethered plans for about two months. I’ll admit that it hasn’t felt as scary as I had imagined. What is scary, however, is realising that we are composed of status symbols. Stripped of my routine, my daily vices, and activities that I have done without question for years, I must now build myself up from scratch. Then begins the questioning:
+
+do I need to pay €65 a month for a hot yoga subscription I barely use? Can I afford to eat out 4, 5 times a month? Have I normalised only buying organic and therefore the more expensive grocery item? Is it imperative that I support the arts and renew my cinema and museum subscription every year?
+
+What I’ve realised, glaringly, during this period is that a lot of what we consider our personality is made up of doing and buying things. If you belong to the yuppie elite that I have for such a long time, we, as much as we like to pretend we don’t, share a similar affinity for these things. We’re all kind of the same. This isn’t news. What I’m struggling to come to terms with is when sudden life situations mean you are ejected from this lifestyle. I am certain that I know myself very well; I am someone who is passionate, who is sincere, who is empathetic and sensitive. But I also know that my status in society is bolstered by things in my house, what I wear, my job. This is a house of cards of my own making, that I have built over years of ambition, drive and the desire to have it all. I needed that promotion; otherwise I’d be languishing at the same level for years. I needed to climb that ladder in every sense. I work in a fickle industry, one that asks so much of you, and one that demands real “creativity”, but in the same breath talks about automising your work for efficiency. Nothing, nothing, nothing, nothing matters, I’ve realised. And as much as it is terrifying, it is freeing.
+
+![I Am Crazy But I Am Free TikTok sound](https://substack-post-media.s3.amazonaws.com/public/images/58a48cf8-9bd2-4288-8579-b0de9285eacf_432x462.jpeg)
+
+As our Lord and Saviour Lana says
+
+In the midst of the roller coaster that has been the last 2 months, I have surrounded myself with those I love. I do the things that bring me joy, things that don’t cost money, like going for a walk with a podcast and a homemade coffee in a mug. I peel an orange at my desk and inhale its citrusy spritz, halfway through a book I’ve had the time to not be able to put down. I call good friends during the day for hours, laughing and listening as I walk in circles in my living room. I finally have time to try that new recipe I’ve been looking to make, and take a trip to the Asian supermarket to find an elusive spice or vegetable, never available in my local supermarket. I FaceTime my grandparents. These are the things that matter to me. This is what is important. This is what I will continue to do. xx
