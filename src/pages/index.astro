@@ -18,7 +18,7 @@ const { likes } = home.data;
 
 const essays = (await getEssays())
   .filter((essay) => essay.id !== 'gardening-1-your-unemployed-friend')
-  .sort((a, b) => a.data.order - b.data.order);
+  .sort((a, b) => (b.data.date ?? '').localeCompare(a.data.date ?? '') || a.data.order - b.data.order);
 const homepageWork = [
   ['vio', '/videos/vio/logo-animation.mp4', 'Vio logo animation'],
   ['nr-magazine', nrCover, 'NR Magazine issue 17 cover featuring VTSS'],
