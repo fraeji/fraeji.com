@@ -1,5 +1,5 @@
 ---
-name: Freya von Noorden Pierce
+name: Fraeji
 tagline: Writing, strategy, campaigns
 email: fpierce7@gmail.com
 substack: https://fraeji.substack.com
